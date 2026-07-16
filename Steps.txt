@@ -1,0 +1,281 @@
+Go to URl https://lppuattchfl.tatacapital.com/login/
+Maximize the chrome window
+Click on login textfield Xpath="//*[@id="username"]"
+Enter value "91008296"
+Click on Password textfield Xpath="//*[@id="password"]"
+Enter Value "Bth#1234"
+Click on login button Xpath="//*[@id="but_login"]"
+Wait for 1 minute
+Click on Start new loan button Xpath ="//*[@id="mat-tab-content-0-1"]/div/app-dashboard/div/div[2]/div/lpp-creditpipelinemetrics/div/div/div[2]/div/div/div/div[1]/div/div[2]/div/button"
+click on radio button yes Xpath="//*[@id="new_lead_search_1_IsitaDirectSourcedcase_inpValue_Yes"]"
+Click on Dropdown xpath="//*[@id="new_lead_search_8_SourcingBranch"]"
+Select valuw from dropdown Xpath="//*[@id="new_lead_search_8_SourcingBranch"]/option[2]"
+Click on Proceed button Xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-lead-search/div/div/div[3]/div/button"
+click on dropdown xpath="//*[@id="NBT_req_details_2_SourcingVertical"]"
+Select value from dropdown xpath="//*[@id="NBT_req_details_2_SourcingVertical"]/option[5]"
+Click on income programme dropdown xpath="//*[@id="NBT_req_details_9_IncomeProgram"]"
+Select value from dropdown xpath="//*[@id="NBT_req_details_9_IncomeProgram"]/option[13]"
+Click on construction status dropdown xpath="//*[@id="NBT_req_details_10_ConstructionStatus"]"
+Select value from dropdown="//*[@id="NBT_req_details_10_ConstructionStatus"]/option[3]"
+Click on proposed property occupancy dropdown xpath="//*[@id="NBT_req_details_11_ProposedPropertyOccupancy"]"
+Select value from dropdown xpath="//*[@id="NBT_req_details_11_ProposedPropertyOccupancy"]/option[4]"
+click on loan purpose dropdown xpath="//*[@id="NBT_req_details_13_LoanPurpose"]"
+Select value from dropdown xpath="//*[@id="NBT_req_details_13_LoanPurpose"]/option[8]"
+Click on Property city textfield="//*[@id="NBT_req_details_14_Propertycity"]"
+Enter text "Thane"
+Select firt option from the list
+Click on expected property value text field Xpath="//*[@id="NBT_req_details_15_ExpectedPropertyValue"]"
+Enter value "8000000"
+Click on required loan amount textfield xpath="//*[@id="NBT_req_details_17_RequiredLoanAmount"]"
+Enter value "4000000"
+Click on Tenure textfield xpath="//*[@id="NBT_req_details_18_TenureMonths"]"
+enter value "180"
+Click on proceed button xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-nonbt-request-details/div/div[1]/div[3]/div[6]/div[2]/button"
+click on Distinct occupation dropdown xpath="//*[@id="NLbasicdetails_6_SubProfileDistinctOccupation"]"
+Select value from dropdown xpath="//*[@id="NLbasicdetails_6_SubProfileDistinctOccupation"]/option[3]"
+Click on mobile no textfield Xpath="//*[@id="NLbasicdetails_12_MobileNumber_2_phone_number"]"
+Enter Value="9503794018"
+Click on PAn Textfield Xpath="//*[@id="NLbasicdetails_15_PAN"]"
+Enter Value "KTCPK1268T"
+Click on yes button xpath="//*[@id="searchResults"]/div/div/div[2]/div[2]/div/button[1]"
+Click on Proceed button xpath="//*[@id="selectapplicantpopup"]/div/div/div[2]/div[3]/div/button[2]"
+Click on Proceed button Xpath="/html/body/ngb-modal-window/div/div/div/div[3]/div[3]/div/button"
+Click on firstname textfield Xpath="//*[@id="NLbasicdetails_18_FirstName"]"
+Enter value "Mattie"
+Click in last name Xpath="//*[@id="NLbasicdetails_20_LastName"]"
+Enter value "Shah"
+Click on DOB Textfield xpath="//*[@id="NLbasicdetails_22_DateofBirth"]/div/div/input"
+Emter value "04/02/1999"
+Click on RPT Flag radio button as NO Xpath="//*[@id="NLbasicdetails_25_RPTFlag_inpValue_No"]"
+Click on city textfield xpath="//*[@id="NLbasicdetails_31_City"]"
+Enter value "Thane"
+Select first value from dropdown
+Click on property owner radio button as yes xpath="//*[@id="NLbasicdetails_33_PropertyOwner_inpValue_Yes"]"
+Click on designation Textfield xpath="//*[@id="NLbasicdetails_36_Designation"]"
+Enter value "Software Engineer"
+Click on personal Email  ID textfield xpath="//*[@id="NLbasicdetails_40_PersonalEmailID"]"
+Enter value "deepakbhagat5996@gmail.com"
+click on official email id radio button as NO xpath="//*[@id="NLbasicdetails_41_IsOfficialEmailIDAvailable_inpValue_No"]"
+Click on customer is dropdown xpath="//*[@id="NLbasicdetails_45_Customeris"]"
+Select second value from dropdown xpath="//*[@id="NLbasicdetails_45_Customeris"]/option[3]"
+Click on manual scavenger radio button as no xpath="//*[@id="NLbasicdetails_46_WhetherManualScavenger_inpValue_No"]"
+Click on exserviceman radio button as no xpath="//*[@id="NLbasicdetails_46_WhetherManualScavenger_inpValue_No"]"
+Click on person with disability radiobutton as NO Xpath="//*[@id="NLbasicdetails_50_PersonwithDisability_inpValue_No"]"
+Click on proceed button Xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-personal-details/div[1]/div/div[7]/div/div[4]/div/button"
+Wait for 3 minutes
+Click on Finish button xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-otp-verification/div/div/div[8]/div/button/span[1]"
+Click on check payment radio button xpath="//*[@id="payment_options_3_SelectPaymentMode_inpValue_Cheque payment"]"
+Click on proceed button xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-offer/app-final-eligibility/div/div/div[5]/app-payment/app-online-payment/div[1]/div[4]/div/button"
+Click on Received from Dropdown Xpath="//*[@id="chqdtls0_1_ReceivedFrom"]"
+Select value fron dropdown having xpath="//*[@id="chqdtls0_1_ReceivedFrom"]/option[2]"
+click on cheque no textfield Xpath="//*[@id="chqdtls0_2_ChequeNumber"]"
+Enter value "6565345"
+Click on Instrument date textfiled Xpath="//*[@id="chqdtls0_4_InstrumentDate"]/div/div/input"
+Enter value "09/06/2026"
+Click on bank name searchfield xpath="//*[@id="chqdtls0_5_BankName"]"
+Enter value "SBI"
+Select first value from the list
+Click on Bank branch Searchfield xpath="//*[@id="chqdtls0_6_BankBranch"]"
+Enter value "Thane"
+Select first value from the list
+Click on proceed button xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-payment/app-cheque-capture/div/div/div[3]/div/button"
+Click on Physical KYC radio button xpath="//*[@id="TCL_KYC_Done_Through_1_KYCofthisapplicanttobeinitiatedthrough_inpValue_Physical KYC"]"
+Click on Add KYC Button xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-kyc-details/div[1]/div/div[5]/div/div[2]/button"
+Click on checkbox xpath="//*[@id="iist_TCL_KYC_Information_1_DocumentType_Proof of Address"]"
+Click on checkbox xpath="//*[@id="iist_TCL_KYC_Information_1_DocumentType_Proof of Identity"]"
+Click on Identification type dropdown xpath="//*[@id="TCL_KYC_Information_2_IdentificationType"]"
+Select value from dropdown having xpath="//*[@id="TCL_KYC_Information_2_IdentificationType"]/option[2]"
+Click on identification no Textfield Xpath="//*[@id="TCL_KYC_Information_4_Identificationnumber"]"
+Enter value "821619713983"
+Click on IPV done by dropdown xpath="//*[@id="TCL_KYC_Information_10_KYCOSVIPVdoneby"]"
+Select this value from dropdown having xpath="//*[@id="TCL_KYC_Information_10_KYCOSVIPVdoneby"]/option[2]'
+Click on KYC Date Textfield xpath="//*[@id="TCL_KYC_Information_11_KYCDate"]/div/div[1]/input"
+Enter value "09/06/2026
+Click on employee name search field xpath ="//*[@id="TCL_KYC_Information_13_EmployeeName"]"
+Enter Name "Saidas Patil"
+Select first option
+Click on save button xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-kyc-details/div[1]/div/div[5]/div/div[3]/div/div[2]/div/button[2]"
+Click on radio button xpath="//*[@id="TCL_KYC_Details_1_KYCofthisapplicantwillbedonethrough_inpValue_KYC through Image Upload"]"
+Click on proceed button Xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-kyc-details/div[1]/div/div[9]/div/div/button"
+wait 10 seconds
+Click on new address radio button Xpath="//*[@id="TCL_Current_Address_1_CurrentAddresssameas_inpValue_New Address"]"
+Click on pincode textfield xpath="//*[@id="TCL_New_Address_1_NewAddress_2_Pincode"]"
+Enter value "400601"
+Click on street and building no textfield xpath="//*[@id="TCL_New_Address_1_NewAddress_9_StreetandBuildingNameNo"]"
+Enter value "Near rajindra ashram"
+Click on flat no textfield xpath="//*[@id="TCL_New_Address_1_NewAddress_10_FlatHousePlotNoandFloor"]"
+Enter value "flat no 4201"
+Click on radio button xpath="//*[@id="TCL_Permanent_Address_1_PermanentAddresssameas_inpValue_Current address"]"
+wait 20 seconds 
+Click on initiate bureau button Xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-bureau/app-bureau-check/div[1]/div/div[3]/div[4]/div/div/button"
+Click on radio button Xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-bureau/app-bureau-check/div[1]/div/div[4]/div/div[1]/form/div/div/label[2]/input"
+Click on proceed button Xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-bureau/app-bureau-check/div[1]/div/div[4]/div/div[2]/div/button"
+Wait 20 seconds
+Click on employer type dropdown Xpath="//*[@id="Income_Details_1_EmployerType"]"
+Select value from dropdown Xpath="//*[@id="Income_Details_1_EmployerType"]/option[9]"
+Click on employer name textfield xpath="//*[@id="Income_Details_2_EmployerName"]"
+Enter value "Qualitykiosk Technologies"
+Click on textfield xpath="//*[@id="Income_Details_5_TotalWorkExperience_1_Years"]"
+Enter value "4'
+Click on textfield xpath ="//*[@id="Income_Details_5_TotalWorkExperience_2_Months"]"
+Enter value "4"
+click on retirement age textfield xpath="//*[@id="Income_Details_6_RetirementAge"]"
+Enter value "70"
+click on MGS textfiled xpath="//*[@id="Income_Details_7_MonthlyGrossSalary"]"
+Enter value ="100000"
+Click on monthly net salary textfield xpath="//*[@id="Income_Details_8_MonthlyNetSalary"]"
+Enter value "100000"
+Click on delete icon Xpath="//*[@id="undefined_formId"]/div[2]/div[3]/div"
+Click on household abbual income textfield xpath="//*[@id="Income_details_new_2_HouseholdAnnualIncomeperannum"]"
+Enter value "1200000"
+Click on delete icon xpath="//*[@id="undefined_formId"]/div[2]/div[3]/div"
+Click on proceed button xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-income/div/div[1]/div[6]/div/div[4]/div/div/button"
+wait 10 seconds
+Click on accept offer xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-offer/app-eligibility/div[1]/div/form/div/label"
+click on Proceed button Xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-offer/app-eligibility/div[1]/div/div[4]/div/button"
+wait 10 seconds
+Click on button xpath="//*[@id="options"]/div[2]/app-select-option/div/div/span[1]"
+Wait 5 seconds
+Click on mother name textfield Xpath="//*[@id="Applicant_Form_Personal_Details_Dummy_2_MotherName"]"
+Enter value "Sanjana"
+Click on father name textfield Xpath="//*[@id="Applicant_Form_Personal_Details_Dummy_3_FatherName"]"
+Enter value "Sanju"
+click on textfiled xpath="//*[@id="Applicant_Form_Address_Since_1_Durationatcurrentaddress_1_Years"]"
+enter value "5"
+Click on textfield xpath="//*[@id="Applicant_Form_Address_Since_1_Durationatcurrentaddress_2_Months"]"
+Enter value "5"
+Click on radio button Xpath="//*[@id="Permanent_Address_1_IsPermanentAddresssameasCommunicationAddress_inpValue_Yes"]"
+Click on Pen icon xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-digital-application-form/app-applicat-form/div[1]/div[1]/div[8]/div[4]/form/div/div/i"
+Click on pincode textfield xpath="//*[@id="Applicant_Form_Edit_Address_1_Addaddress_2_Pincode"]"
+Enter value "400601"
+Click on street textfield Xpath="//*[@id="Applicant_Form_Edit_Address_1_Addaddress_9_StreetandBuildingNameNo"]"
+Enter value "Near rajindra ashram'
+Enter flat no textfield xpath="//*[@id="Applicant_Form_Edit_Address_1_Addaddress_10_FlatHousePlotNoandFloor"]"
+Enter value "flat no 4201"
+Click on proceed button Xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-digital-application-form/app-edit-address/div/div/div[4]/div/button"
+Wait 2 sec
+Click on radio button xpath="//*[@id="Preferred_Mailing_Address_1_AllCommunicationtobesenthere_inpValue_Current / Communication Address"]"
+Click on radiobutton Xpath="//*[@id="Preferred_email_id_for_communication_1_Selectanyone_inpValue_Personal Email Id"]"
+Click on Proceed button Xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-digital-application-form/app-applicat-form/div[1]/div[2]/div/button"
+Wait 5 seconds
+Click on right arrow icon xpath="//*[@id="mat-expansion-panel-header-2"]/span/mat-panel-description/mat-icon"
+Click on first name textfield xpath="//*[@id="Reference_New_0_1_FullName"]"
+Enter value "SAI"
+Click on relationship Dropdown Xpath="//*[@id="Reference_New_0_2_Relationship"]"
+Select fourth value from dropdown xpath="//*[@id="Reference_New_0_2_Relationship"]/option[4]"
+Click on mobile no textfield Xpath="//*[@id="Reference_New_0_3_MobileNo_2_phone_number"]"
+Enter value "8989237611"
+click on pincode textfield xpath="//*[@id="Referance_Address_0_1_Address_1_Pincode"]"
+Enter value "400601"
+Click on Street textfield xpath="//*[@id="Referance_Address_0_1_Address_8_StreetandBuildingNameNo"]"
+Enter value "Rajindra ashram"
+Click on Flat textfield xpath="//*[@id="Referance_Address_0_1_Address_9_FlatHousePlotNoandFloor"]"
+Enter value "flat no 4201"
+Click on save button xpath="//*[@id="cdk-accordion-child-2"]/div/button[2]"
+
+Click on right arrow icon xpath="//*[@id="mat-expansion-panel-header-3"]/span/mat-panel-description/mat-icon"
+Click on first name textfield xpath="//*[@id="Reference_New_1_1_FullName"]"
+Enter value "SAI"
+Click on relationship Dropdown Xpath="//*[@id="Reference_New_1_2_Relationship"]"
+Select fourth value from dropdown xpath="//*[@id="Reference_New_1_2_Relationship"]/option[4]"
+Click on mobile no textfield Xpath="//*[@id="Reference_New_1_3_MobileNo_2_phone_number"]"
+Enter value "8989237722"
+click on pincode textfield xpath="//*[@id="Referance_Address_1_1_Address_1_Pincode"]"
+Enter value "400601"
+Click on Street textfield xpath="//*[@id="Referance_Address_1_1_Address_8_StreetandBuildingNameNo"]"
+Enter value "Rajindra ashram"
+Click on Flat textfield xpath="//*[@id="Referance_Address_1_1_Address_9_FlatHousePlotNoandFloor"]"
+Enter value "flat no 4201"
+Click on save button xpath="//*[@id="cdk-accordion-child-3"]/div/button[2]"
+Click on Proceed button Xpath="/html/body/app-root/app-landing/div[2]/div[2]/div[3]/app-dos/div[1]/app-digital-application-form/app-application-form/div/div/div[7]/div/button[1]"
+Wait 5 seconds
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
